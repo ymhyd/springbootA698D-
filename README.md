@@ -1,5 +1,3 @@
-# springbootA698D-
-springbootA698D 基于SpringBoot的剧本杀管理系统
 ## 源码问题查看主页咨询
 
 ### 一、关键词
